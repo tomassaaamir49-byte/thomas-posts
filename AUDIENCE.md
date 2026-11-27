@@ -70,6 +70,12 @@ Account activity data (Metricool best-time, both networks): strongest 10:00–12
 - Tones: 'sharp & smart' (youth) leads; 'respectful حضرتك' (older) earns comments with number asks; 'calm, reassuring' (parents) gets follows.
 - This week's new time test: older on Friday 19:00 after Maghrib (20 Nov) — pending publication. Saturday 21:00 youth (21 Nov) tests whether youth + 21:00 beats the Saturday weakness.
 
+## What the data says (refreshed 2026-11-27, Friday)
+- Demographics (IGAG, ~310 followers): 18–24 ≈ 66% (men 145, women 53, unknown 8), 25–34 ≈ 18% (56), 13–17 ≈ 7% (22), 35+ ≈ 8% (35–44: 15, 45–54: 10, 65+: 1). Men ≈ 70%. Unchanged → youth core; parents/older mainly via Facebook.
+- No Instagram post stats from Metricool since ~20 Nov (IGPO empty 3 runs) → no new time/tone evidence. Standing rules: youth & parents weekday 21:00–22:00; older at 11:00 (reach leader 423) — never at night; avoid midday and after-midnight.
+- Tones: 'sharp & smart' (youth) leads; 'respectful حضرتك' (older) earns comments with number/either-or asks; 'calm, reassuring' (parents) gets follows.
+- This week's new time test: older on Saturday 11:00 (28 Nov) — Saturday mornings were weak in account activity data, so compare with weekday 11:00.
+
 ## Brand voice — premium, elegant, respectful (applies to every audience)
 - The account is a premium medical brand: polished, calm, confident, trustworthy — like a refined clinic, never like a street ad.
 - Language: clean, elegant Egyptian Arabic (عامية راقية) — clear and warm, no slang, no vulgar or crowd-pleasing jokes, no exaggeration or panic, no English words. Medical terms explained simply and precisely.

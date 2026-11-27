@@ -63,6 +63,14 @@ Egyptian news mid–late Nov 2026: MoH launched the antimicrobial-resistance cam
 - تساقط الشعر عند الشباب: ٥٠–١٠٠ شعرة في اليوم طبيعي (youth, NHS)
 - قلة النوم وقت الامتحانات (youth, Dec–Jan exams)
 
+### Added 2026-11-27 (weekly refresh)
+Egyptian news late Nov 2026: MoH says most people with respiratory symptoms have flu-like viral infections (flu season peak), warns again against irrational antibiotic use; winter respiratory season continues; exam season approaches (Dec–Jan).
+- الدوخة لما تقوم مرة واحدة (used 28 Nov, NHS + Mayo Clinic)
+- الإنفلونزا في البيت: إمتى ترتاح وإمتى تروح للدكتور (general/older, NHS)
+- قلة النوم وقت الامتحانات (youth, Dec–Jan exams, NHS/CDC)
+- الكشف المبكر لسرطان الثدي (women/older, WHO/NHS — tactful)
+- السقوط عند الكبار في البيت: إزاي تمنعه (older, NHS falls)
+
 ## 2. Evergreen — most searched symptoms & questions
 (Most-googled health searches: lightheadedness, hair loss, memory, fatigue, bloating, congestion, cholesterol, kidney stones, headache, dandruff, A1C, immunity, metabolism, water, salt.)
 - تساقط الشعر: أسباب بنتجاهلها
